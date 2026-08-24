@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeevaa Narayanan — Business Analyst &amp; Associate Product Manager</title>
+<meta name="description" content="Business Analyst / Associate Product Manager with 4+ years across requirements analysis, enterprise SaaS, supply chain (TMS/WMS) and data engineering. 95%+ on-time delivery, 99% UAT pass rate.">
+<meta property="og:title" content="Jeevaa Narayanan — Business Analyst & Associate Product Manager">
+<meta property="og:description" content="Requirements analysis, process documentation and product delivery across enterprise SaaS and supply chain platforms.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%2312151C%22/><text x=%2250%22 y=%2266%22 font-family=%22monospace%22 font-size=%2244%22 fill=%22%23F4F5F0%22 text-anchor=%22middle%22>JN</text></svg>">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="boot">
+  <div class="boot-lines">
+    <div class="ln" style="animation-delay:.1s">SYS <span class="ok">ONLINE</span></div>
+    <div class="ln" style="animation-delay:.5s">GPS <span class="ok">LOCKED</span></div>
+    <div class="ln" style="animation-delay:.9s">ROUTE JN-2026 <span class="ok">LOADED</span></div>
+    <div class="ln" style="animation-delay:1.3s">ENGINE <span class="ok">START</span><span class="boot-caret"></span></div>
+  </div>
+</div>
+
+<canvas id="scene-canvas"></canvas>
+
+<div id="hud">
+  <div class="hud-lights">
+    <span class="hud-light on"></span><span class="hud-light on"></span><span class="hud-light"></span>
+  </div>
+  <div class="hud-coords" id="hudCoords">
+    ROUTE <b id="hudPct">0%</b><br>
+    STOP <span id="hudStop">—</span>
+  </div>
+  <div class="hud-gate-toast" id="hudToast"></div>
+  <div class="hud-tracker" id="hudTracker">
+    <div class="tracker-head">LIVE TRACKING</div>
+    <canvas class="hud-radar" id="hudRadar" width="120" height="120"></canvas>
+    <div class="tracker-list" id="trackerList"></div>
+  </div>
+</div>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="logo"><span class="logo-mark">JN</span>Jeevaa Narayanan</a>
+    <div class="nav-links">
+      <a href="#experience">Experience</a>
+      <a href="#products">Products</a>
+      <a href="#journey">Journey</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#credentials">Credentials</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <a class="nav-cta" href="#contact">Let's connect ↗</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#experience">Experience</a>
+  <a href="#products">Products</a>
+  <a href="#journey">Journey</a>
+  <a href="#toolkit">Toolkit</a>
+  <a href="#credentials">Credentials</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow hero-eyebrow">Chennai, India · Serving notice</div>
+        <h1>Turns messy business<br>needs into <span class="accent">requirements<br>that ship.</span></h1>
+        <p class="hero-sub">Business Analyst &amp; Associate Product Manager with 4+ years across requirements analysis, process documentation and data engineering — in enterprise SaaS, supply chain and banking.</p>
+        <div class="hero-role">
+          <span>Business Analyst</span>
+          <span>Associate Product Manager</span>
+          <span>Supply Chain &amp; TMS</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#experience">See the work</a>
+          <a class="btn btn-ghost" href="https://linkedin.com/in/jeevaa-narayanan-411086190" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+        </div>
+        <div class="scroll-cue">
+          <span>Scroll</span>
+          <span class="chevron"></span>
+        </div>
+      </div>
+
+      <div class="waybill reveal">
+        <div class="waybill-top">
+          <div class="waybill-id">TRACKING NO.<br><b>JN · APM/BA · 2026</b></div>
+          <div class="status-chip"><span class="status-dot"></span>OPEN TO WORK</div>
+        </div>
+
+        <div class="route-track">
+          <div class="route-line"></div>
+          <div class="route-points">
+            <div class="route-point"><span class="dot"></span><span class="lbl">Data<br>Engineer</span></div>
+            <div class="route-point"><span class="dot"></span><span class="lbl">BA &amp;<br>Designer</span></div>
+            <div class="route-point"><span class="dot"></span><span class="lbl">Product<br>Intern</span></div>
+            <div class="route-point"><span class="dot"></span><span class="lbl">Assoc.<br>PM</span></div>
+          </div>
+        </div>
+
+        <div class="waybill-stats">
+          <div class="wstat"><b>40+</b><span>REQUIREMENTS DOCS · 100% SIGN-OFF</span></div>
+          <div class="wstat"><b>99%</b><span>UAT PASS RATE</span></div>
+          <div class="wstat"><b>95%+</b><span>ON-TIME DELIVERY</span></div>
+          <div class="wstat"><b>80+</b><span>REQUIREMENTS MANAGED</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ IMPACT STRIP ============ -->
+  <section class="impact">
+    <div class="wrap impact-grid">
+      <div class="impact-item"><div class="impact-num" data-count="40" data-suffix="+">0</div><div class="impact-label">Requirements docs delivered, 100% sign-off</div></div>
+      <div class="impact-item"><div class="impact-num" data-count="95" data-suffix="%+">0</div><div class="impact-label">On-time delivery across cycles</div></div>
+      <div class="impact-item"><div class="impact-num" data-count="99" data-suffix="%">0</div><div class="impact-label">UAT pass rate, 50+ test cases</div></div>
+      <div class="impact-item"><div class="impact-num" data-count="80" data-suffix="+">0</div><div class="impact-label">Requirements managed across cycles</div></div>
+      <div class="impact-item"><div class="impact-num" data-count="20" data-suffix="%">0</div><div class="impact-label">Rework reduced through early validation</div></div>
+      <div class="impact-item"><div class="impact-num" data-count="4" data-suffix="+">0</div><div class="impact-label">Years across data, design &amp; product</div></div>
+    </div>
+  </section>
+
+  <!-- ============ EXPERIENCE ============ -->
+  <section class="experience" id="experience">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Manifest</div>
+        <h2>Where the requirements were written.</h2>
+      </div>
+
+      <div class="exp-list reveal-stagger">
+        <div class="exp-row">
+          <div class="exp-when">Aug 2025 — Present</div>
+          <div class="exp-rail"></div>
+          <div class="exp-body">
+            <div class="exp-role">Associate Product Manager</div>
+            <span class="exp-org">TVS Supply Chain Solutions</span>
+            <div class="exp-tags"><span>TMS Platform</span><span>Supply Chain SaaS</span><span>B2B Enterprise</span></div>
+            <ul>
+              <li>Led requirements gathering and analysis for a multi-client TMS platform — <em>20+ requirement documents, 100% stakeholder sign-off.</em></li>
+              <li>Gathered and analysed regulatory requirements for eCMR digital documentation to support customer expansion into Spain; designed the eCMR generation workflow and automated WhatsApp driver notifications with QR-based document access.</li>
+              <li>Owned end-to-end onboarding of a new India customer — application implementation, internal systems integration, and end-user training through go-live.</li>
+              <li>Rolled out the application for customers in Spain, Ireland and Australia, driving implementation and user adoption across new markets.</li>
+              <li>Documented 20+ user stories and acceptance criteria using MoSCoW prioritisation, managing <em>80+ requirements across 15+ delivery cycles at 95%+ on-time accuracy.</em></li>
+              <li>Owned UAT execution across <em>50+ test cases with a 99% pass rate.</em></li>
+              <li>Used Claude, ChatGPT and Microsoft Copilot to accelerate PRD drafting, release notes and test-case validation, and Power Automate to remove manual stakeholder-notification steps.</li>
+              <li>Primary point of contact for requirement clarification across clients, 15+ engineers, 8+ QA analysts and the infrastructure team.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="exp-row">
+          <div class="exp-when">Jun 2025 — Jul 2025</div>
+          <div class="exp-rail"></div>
+          <div class="exp-body">
+            <div class="exp-role">Product Intern</div>
+            <span class="exp-org">TVS Supply Chain Solutions</span>
+            <div class="exp-tags"><span>WMS Platform</span><span>Enterprise Logistics</span></div>
+            <ul>
+              <li>Supported requirements analysis and process documentation for WMS roadmap planning through stakeholder workshops.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="exp-row">
+          <div class="exp-when">Dec 2024 — Jan 2025</div>
+          <div class="exp-rail"></div>
+          <div class="exp-body">
+            <div class="exp-role">Operations &amp; Process Analyst Intern</div>
+            <span class="exp-org">Airport Authority of India (AAICLAS)</span>
+            <div class="exp-tags"><span>Air Cargo Operations</span><span>Warehouse Optimisation</span></div>
+            <ul>
+              <li>Analysed cargo throughput and warehouse process inefficiencies, documenting load planning requirements and SLA specifications.</li>
+              <li>Supported contract validation and operational documentation for air cargo management processes.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="exp-row">
+          <div class="exp-when">Mar 2023 — Jul 2024</div>
+          <div class="exp-rail"></div>
+          <div class="exp-body">
+            <div class="exp-role">Business Analyst &amp; Product Designer</div>
+            <span class="exp-org">Tata Consultancy Services (TCS)</span>
+            <div class="exp-tags"><span>Banking Domain</span><span>Enterprise SaaS</span><span>10+ Feature Releases</span></div>
+            <ul>
+              <li>Gathered and documented business requirements across 10+ banking feature releases, translating stakeholder needs into user flows and acceptance criteria.</li>
+              <li>Conducted user research and usability analysis to validate requirements and personas — <em>contributed to a 30% reduction in support queries.</em></li>
+              <li>Designed and established a reusable design system adopted across multiple banking application modules, improving consistency and cutting UI development effort.</li>
+              <li>Prototyped high-fidelity user flows using Figma AI, accelerating wireframe-to-prototype iteration for stakeholder validation.</li>
+              <li>Led a CSR-driven grievance management system initiative for a cultural organisation, defining workflows for submission, categorisation, escalation and closure.</li>
+              <li>Validated end-to-end requirement delivery through UAT, achieving <em>zero critical defects at go-live.</em></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="exp-row">
+          <div class="exp-when">May 2021 — Mar 2023</div>
+          <div class="exp-rail"></div>
+          <div class="exp-body">
+            <div class="exp-role">Data Engineer</div>
+            <span class="exp-org">Tata Consultancy Services (TCS)</span>
+            <div class="exp-tags"><span>Banking Domain</span><span>Enterprise Data Pipelines</span></div>
+            <ul>
+              <li>Analysed and optimised ETL pipelines using SQL and Informatica — <em>20% improvement in data processing efficiency, 25% reduction in query time.</em></li>
+              <li>Documented and automated reporting workflows via Unix scripts, supporting downstream business reporting requirements.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRODUCT CASE STUDIES ============ -->
+  <section class="products" id="products">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Cargo manifest</div>
+        <h2>Two products, one shared backlog.</h2>
+      </div>
+
+      <div class="product-card reveal tilt">
+        <div class="product-head">
+          <div>
+            <span class="product-tag">TMS · Product 01</span>
+            <h3>Enterprise Transportation Platform</h3>
+          </div>
+          <span class="product-count">7 features shipped</span>
+        </div>
+        <p class="product-desc">The operational core: warehouse managers view, group and edit orders, assign them to drivers, track deliveries live, and manage exceptions from a single dashboard.</p>
+        <div class="feature-grid">
+          <div class="feature-chip"><b>Dynamic ETA</b><span>Live ETA calculation across multi-drop journeys</span></div>
+          <div class="feature-chip"><b>Ad-hoc Drop Management</b><span>Add, remove and rearrange delivery drops on the fly</span></div>
+          <div class="feature-chip"><b>Exception Management</b><span>Clearer visibility and handling of transport exceptions</span></div>
+          <div class="feature-chip"><b>Scheduled Orders</b><span>Create planned orders ahead of dispatch</span></div>
+          <div class="feature-chip"><b>Consolidated Dashboard</b><span>One in-app view across all active orders</span></div>
+          <div class="feature-chip"><b>UI/UX Modernisation</b><span>Figma-led redesign for clearer workflows</span></div>
+        </div>
+      </div>
+
+      <div class="product-card reveal tilt">
+        <div class="product-head">
+          <div>
+            <span class="product-tag">TMS · Product 02</span>
+            <h3>Auction-Based Transportation Platform</h3>
+          </div>
+          <span class="product-count">Bidding model</span>
+        </div>
+        <p class="product-desc">A different mechanic entirely: warehouse managers send orders to auction, drivers bid to win the job, and the platform manages the full cycle from bid to delivery.</p>
+
+        <div class="auction-flow">
+          <span>Order</span><i>→</i><span>Warehouse Manager</span><i>→</i><span>Bid Price</span><i>→</i><span>Auction</span><i>→</i><span>Driver Bidding</span><i>→</i><span>Winner Selected</span><i>→</i><span>Delivery</span>
+        </div>
+
+        <div class="ai-feature">
+          <div class="ai-feature-head">
+            <span class="eyebrow" style="margin-bottom:0;">Flagship feature</span>
+            <h4>AI-Assisted Bid Price Recommendation</h4>
+            <p>Managed end-to-end from requirements through release. Warehouse managers need an informed starting point before quoting a bid price — the system recommends one, but never decides alone.</p>
+          </div>
+
+          <div class="ai-diagram">
+            <div class="ai-params">
+              <div class="ai-param">Distance</div>
+              <div class="ai-param">Route</div>
+              <div class="ai-param">Historical Pricing</div>
+              <div class="ai-param">Vehicle Type</div>
+            </div>
+            <div class="ai-arrow-down">↓</div>
+            <div class="ai-step">Recommended Bid Price</div>
+            <div class="ai-arrow-down">↓</div>
+            <div class="ai-step highlight">Warehouse Manager Decision</div>
+            <div class="ai-arrow-down">↓</div>
+            <div class="ai-step">Auction</div>
+          </div>
+
+          <div class="ai-principle">The AI supports the decision — the warehouse manager stays in control of the final price.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ JOURNEY ============ -->
+  <section class="journey" id="journey">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Route</div>
+        <h2>Data → Business → Design → Product.</h2>
+      </div>
+      <div class="journey-path reveal-stagger">
+        <div class="jstop">
+          <div class="jstop-num">01 · 2021–2023</div>
+          <h4>Data Engineer</h4>
+          <p>Built a technical foundation — SQL, ETL pipelines, Informatica — inside a live banking data platform.</p>
+          <span class="arrow">→</span>
+        </div>
+        <div class="jstop">
+          <div class="jstop-num">02 · 2023–2024</div>
+          <h4>Business Analyst &amp; Product Designer</h4>
+          <p>Moved closer to the business and user side — requirements, Figma, design systems, UAT ownership.</p>
+          <span class="arrow">→</span>
+        </div>
+        <div class="jstop">
+          <div class="jstop-num">03 · 2024–2025</div>
+          <h4>Supply Chain Specialisation</h4>
+          <p>Post Graduate Diploma in Logistics &amp; Supply Chain Management, plus hands-on WMS and air cargo operations work.</p>
+          <span class="arrow">→</span>
+        </div>
+        <div class="jstop">
+          <div class="jstop-num">04 · 2025–Present</div>
+          <h4>Associate Product Manager</h4>
+          <p>Owns requirements end-to-end across a multi-client TMS platform — from discovery through UAT and release.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TOOLKIT ============ -->
+  <section class="toolkit" id="toolkit">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Manifest of tools</div>
+        <h2>What's actually in the toolkit.</h2>
+      </div>
+      <div class="toolkit-grid reveal-stagger">
+        <div class="tk-col">
+          <h4>Requirements &amp; Docs</h4>
+          <ul>
+            <li>Requirements Gathering</li>
+            <li>BRD / FRD Documentation</li>
+            <li>User Stories &amp; Acceptance Criteria</li>
+            <li>Process Mapping</li>
+            <li>MoSCoW Prioritisation</li>
+          </ul>
+        </div>
+        <div class="tk-col">
+          <h4>Business Analysis</h4>
+          <ul>
+            <li>Business Process Analysis</li>
+            <li>Gap Analysis</li>
+            <li>Competitive Analysis</li>
+            <li>Market Research</li>
+            <li>Voice of Customer (VoC)</li>
+          </ul>
+        </div>
+        <div class="tk-col">
+          <h4>Delivery &amp; Testing</h4>
+          <ul>
+            <li>Agile &amp; Scrum</li>
+            <li>Sprint Planning</li>
+            <li>Backlog Grooming</li>
+            <li>UAT Ownership</li>
+            <li>SLA/SLO Validation</li>
+            <li>Release Management</li>
+          </ul>
+        </div>
+        <div class="tk-col">
+          <h4>Data, Tools &amp; AI</h4>
+          <ul>
+            <li>SQL · ETL Pipelines · Informatica</li>
+            <li>Power BI (basics) · Excel (advanced in progress)</li>
+            <li>Jira · Confluence · Azure DevOps · Figma</li>
+            <li>Claude, ChatGPT, Copilot for documentation &amp; testing</li>
+            <li>Power Automate</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CREDENTIALS ============ -->
+  <section class="credentials on-dark" id="credentials">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Paperwork</div>
+        <h2>Education, certifications &amp; recognition.</h2>
+      </div>
+      <div class="cred-grid reveal-stagger">
+        <div class="cred-card tilt">
+          <h4>Education</h4>
+          <div class="entry">
+            <b>PG Diploma — Logistics &amp; Supply Chain Management</b>
+            <span>Loyola College, Chennai · Aug 2024 – Jul 2025</span>
+          </div>
+          <div class="entry">
+            <b>B.E. — Electronics &amp; Communications Engineering</b>
+            <span>Kamaraj College of Engineering &amp; Technology, Virudhunagar · Aug 2017 – Apr 2021</span>
+          </div>
+        </div>
+        <div class="cred-card tilt">
+          <h4>Certifications</h4>
+          <div class="entry">
+            <b>Six Sigma Yellow Belt</b>
+            <p>Quality management, process improvement, data-driven problem solving</p>
+          </div>
+          <div class="entry">
+            <b>Product Management Basics — Simplilearn</b>
+            <p>Requirements analysis, roadmapping, agile delivery, feature prioritisation</p>
+          </div>
+        </div>
+        <div class="cred-card tilt">
+          <h4>Awards &amp; Recognition</h4>
+          <div class="entry"><b>Star of the Month, TCS</b><span>Exceptional individual contribution and delivery impact</span></div>
+          <div class="entry"><b>Elevate Wings Award, TCS</b><span>Outstanding excellence in domain performance</span></div>
+          <div class="entry"><b>On the Spot Award, TCS</b><span>Rapid problem-solving and high-quality deliverables</span></div>
+          <div class="entry"><b>Client Appreciation, TVS SCS</b><span>Zero-disruption deliveries and rapid enterprise onboarding</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PHILOSOPHY ============ -->
+  <section class="philosophy">
+    <div class="wrap">
+      <div class="quote-block reveal">
+        <p>"A requirement is only as good as the person who has to build from it. My job is to remove every ambiguity before it reaches engineering — not after."</p>
+        <div class="attr">How I approach a brief</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div class="eyebrow" style="justify-content:center;">Get in touch</div>
+      <h2>Let's talk about your next requirement.</h2>
+      <p>Open to Business Analyst, Associate Product Manager and Supply Chain Technology roles.</p>
+      <div class="contact-links">
+        <a class="btn btn-primary" href="mailto:jeevaanarayanan07@gmail.com">Email me ↗</a>
+        <a class="btn btn-ghost" href="https://linkedin.com/in/jeevaa-narayanan-411086190" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn btn-ghost" href="tel:+919445115254">+91 94451 15254</a>
+        <a class="btn btn-ghost" href="resume.pdf" target="_blank" rel="noopener">Download Résumé ↓</a>
+      </div>
+      <div class="contact-loc">
+        <span>Chennai, India</span>
+        <span>Open to relocation</span>
+        <span>Serving notice</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <span>© 2026 Jeevaa Narayanan</span>
+  <span>Built as a manifest, not a résumé.</span>
+</footer>
+
+<script src="vendor/three.min.js"></script>
+<script src="scene.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
